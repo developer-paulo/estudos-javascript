@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificador de Nacionalidade</title>
+    <link rel="stylesheet" href="estilo2.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Sistema de Nacionalidade</h1>
+        <h4>Seja bem-vindo!</h4>
+        <p>Informe o país onde você nasceu:</p>
+
+        <form id="form-nacionalidade">
+            <input 
+                type="text" 
+                id="input-pais" 
+                placeholder="Ex: Brasil, Portugal, Japão..." 
+                required
+                autocomplete="off"
+            >
+            <button type="submit">Verificar</button>
+        </form>
+
+        <div id="resultado" class="resultado oculto" aria-live="polite"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
